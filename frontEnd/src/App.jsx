@@ -1,4 +1,4 @@
-import Task from "./components/Task.jsx";
+import Task from "./components/TaskItem.jsx";
 import TaskForm from "./components/TaskForm.jsx";
 
 export default function App() {
